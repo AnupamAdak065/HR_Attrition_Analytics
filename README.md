@@ -175,24 +175,22 @@ Employees scoring 4+ are flagged **High Risk**; 2–3 is **Medium Risk**; 0–1 
 ## 7. Dashboard & Presentation Previews
 
 **Page 1 — Attrition Overview**
-![Attrition Overview](assets/01_attrition_overview.jpg)
+![Attrition Overview](Dashboard/Attrition%20Overview.jpg)
 
 **Page 2 — Compensation & Attrition**
-![Compensation & Attrition](assets/02_compensation_attrition.jpg)
+![Compensation & Attrition](Dashboard/Compensation%20&%20Attrition.jpg)
 
 **Page 3 — Satisfaction & Engagement Drivers**
-![Satisfaction & Engagement Drivers](assets/03_satisfaction_engagement.jpg)
+![Satisfaction & Engagement Drivers](Dashboard/Satisfaction%20&%20Engagement%20Drivers.jpg)
 
 **Page 4 — Work Conditions Risk Factors**
-![Work Conditions Risk Factors](assets/04_work_conditions_risk.jpg)
+![Work Conditions Risk Factors](Dashboard/Work%20Conditions%20Risk%20Factors.jpg)
 
 **Page 5 — Career & Tenure Analysis**
-![Career & Tenure Analysis](assets/05_career_tenure.jpg)
+![Career & Tenure Analysis](Dashboard/Career%20&%20Tenure%20Analysis.jpg)
 
 **Page 6 — Predictive Risk Analysis**
-![Predictive Risk Analysis](assets/06_predictive_risk_score.jpg)
-
-Each page includes synced global slicers (Age, Gender, Department) plus page-specific filters, so any KPI or chart can be sliced live during a review session.
+![Predictive Risk Analysis](Dashboard/Predictive%20Risk%20Score.jpg)
 
 ---
 
@@ -200,23 +198,6 @@ Each page includes synced global slicers (Age, Gender, Department) plus page-spe
 
 Attrition at this organization is not random — it is concentrated in a small, identifiable set of conditions: overtime work, low first-year tenure, low income, low job satisfaction, and frequent travel, with Sales and Sales Representatives as the highest-risk segment. The 16.12% overall attrition rate translates to roughly **$13.6M** in estimated annual salary cost, but the data also points to a clear, prioritized action list rather than a diffuse problem. The Predictive Risk Score turns these findings into an operational tool: **90 currently active employees** already match the profile of past leavers and represent the most immediate opportunity for targeted retention action.
 
----
-
-## Project Structure
-
-```
-hr-attrition-analysis/
-├── README.md
-├── ibm_hr_attrition_analysis.py      # Python EDA notebook (exported script)
-├── HR_Attrition_Dashboard.pbix       # Power BI dashboard
-└── assets/
-    ├── 01_attrition_overview.jpg
-    ├── 02_compensation_attrition.jpg
-    ├── 03_satisfaction_engagement.jpg
-    ├── 04_work_conditions_risk.jpg
-    ├── 05_career_tenure.jpg
-    └── 06_predictive_risk_score.jpg
-```
 ---
 
 ## Author & Contact
